@@ -3,7 +3,7 @@
 **PrivacyToolkit** is a Linux-focused privacy and security utility designed for users who want to operate safely, anonymously, and securely. It combines multiple privacy-hardening features in one single Python tool.
 
 [GitHub Repository](https://github.com/omarmerheb)  
-BTC Donation: `15o7Md2HJrQU2rSNyf5Azt8SPu9aBCCLi9`
+
 
 ---
 
